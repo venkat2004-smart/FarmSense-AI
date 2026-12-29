@@ -1,0 +1,267 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8f3;
+    color: #183b2a;
+}
+
+.header {
+    background: #123d2b;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a8e063;
+}
+
+.tagline {
+    color: #d6eadb;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero {
+    padding: 65px 10px 35px;
+}
+
+.welcome {
+    color: #37844b;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 60px);
+    line-height: 1.12;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #38934b;
+}
+
+.description {
+    color: #607368;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.weather-card {
+    background: #123d2b;
+    color: white;
+    padding: 25px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0 45px;
+}
+
+.card-label {
+    color: #a8e063;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.weather-card h2 {
+    margin-bottom: 10px;
+}
+
+.weather-card p {
+    line-height: 1.7;
+}
+
+.weather-icon {
+    font-size: 45px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-bottom: 50px;
+}
+
+.tool-card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5eee5;
+    transition: transform 0.2s;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+}
+
+.tool-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.tool-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.tool-card p {
+    color: #68796d;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #238343;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #155e30;
+}
+
+.tool-page {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin: 30px 0 50px;
+    min-height: 350px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.back-button {
+    background: #e7f2e9;
+    color: #185b30;
+    margin-bottom: 25px;
+}
+
+.back-button:hover {
+    background: #d3e9d7;
+}
+
+.page-title {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.page-description {
+    color: #637568;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin: 18px 0;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+select,
+textarea,
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd9ce;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.result-box {
+    background: #edf7ee;
+    border-left: 5px solid #238343;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 22px;
+    line-height: 1.8;
+}
+
+.result-box h3 {
+    margin-bottom: 10px;
+}
+
+.result-box ul {
+    padding-left: 22px;
+}
+
+footer {
+    background: #123d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 650px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        padding-top: 40px;
+    }
+
+    .weather-card {
+        align-items: flex-start;
+    }
+
+    .tool-page {
+        padding: 20px;
+    }
+}

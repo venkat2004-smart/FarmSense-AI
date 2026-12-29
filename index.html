@@ -1,0 +1,90 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123d2b">
+    <title>FarmSense AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🌱 FarmSense <span>AI</span></div>
+    <div class="tagline">Smart Farming Assistant</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <p class="welcome">WELCOME TO FARMSENSE AI</p>
+        <h1>Grow Smarter.<br><span>Farm Better.</span></h1>
+        <p class="description">
+            Your intelligent farming companion for better crop decisions and healthier farming.
+        </p>
+    </section>
+
+    <section class="weather-card">
+        <div>
+            <p class="card-label">WEATHER LOCATION</p>
+            <h2 id="location">Your Location</h2>
+            <p id="weather">Check your local weather</p>
+        </div>
+        <div class="weather-icon">🌤️</div>
+        <button onclick="getWeather()">Check Weather</button>
+    </section>
+
+    <section id="homePage">
+        <h2 class="section-title">Smart Farming Tools</h2>
+
+        <div class="features">
+
+            <div class="tool-card">
+                <div class="tool-icon">🌾</div>
+                <h3>Crop Recommendation</h3>
+                <p>Find suitable crops based on soil and season.</p>
+                <button onclick="openPage('crop')">Explore Crops →</button>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-icon">🌱</div>
+                <h3>Soil Health Guide</h3>
+                <p>Understand soil conditions and farming needs.</p>
+                <button onclick="openPage('soil')">Check Soil Guide →</button>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-icon">🦠</div>
+                <h3>Plant Disease Help</h3>
+                <p>Get guidance about common crop diseases.</p>
+                <button onclick="openPage('disease')">Explore Diseases →</button>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-icon">🤖</div>
+                <h3>AI Farming Assistant</h3>
+                <p>Ask farming questions and get helpful guidance.</p>
+                <button onclick="openPage('assistant')">Ask Assistant →</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="toolPage" class="tool-page" hidden>
+        <button class="back-button" onclick="goHome()">← Back to Home</button>
+        <div id="pageContent"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>🌱 FarmSense AI | Smart Agriculture Technology</p>
+    <p>Built for a smarter farming future.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
